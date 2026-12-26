@@ -73,19 +73,19 @@
       <td align="center"><img src="assets/sg-03-logo.svg" width="48" height="48" alt="SG-03 Tape Deck" /></td>
       <td><b>SG-03 Tape Deck</b><br /><sub>本地作曲工坊 · 桌面应用</sub></td>
       <td>基于 ACE-Music-V1-Flash 的本地 48 kHz 立体声游戏 BGM、Lofi 与音效工坊，内置 8 大风格 16 首实测案例，免显卡即可 A/B 瞬切试听。</td>
-      <td><i>监修中...</i> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/tools/ace-music-studio/">说明与试听</a></td>
+      <td><i>监修中...</i><br /><a href="https://slassgear.com/tools/ace-music-studio/">说明与试听</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/sg-04-logo.svg" width="48" height="48" alt="SG-04 Shot Rail" /></td>
       <td><b>SG-04 Shot Rail</b><br /><sub>视频导演台 · 桌面应用</sub></td>
       <td>在一条时间轴上本地重生成参考视频、骨骼控制、去水印和超分，四种模式可前后串联。</td>
-      <td><i>监修中...</i> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/tools/shot-rail/">使用说明</a></td>
+      <td><i>监修中...</i><br /><a href="https://slassgear.com/tools/shot-rail/">使用说明</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/sg-05-logo.svg" width="48" height="48" alt="SG-05 The Silent Cartographer" /></td>
       <td><b>SG-05 The Silent Cartographer</b><br /><sub>安静制图机 · 桌面应用</sub></td>
       <td>集成 Krea 2、MOSS-Image、Z-Image 的 9 模式本地游戏美术工坊：概念图、风格迁移、角色四视图、局部重绘、像素精灵、游戏 UI 与 4K/6K 超分。</td>
-      <td><i>监修中...</i> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/tools/silent-cartographer/">使用说明</a></td>
+      <td><i>监修中...</i><br /><a href="https://slassgear.com/tools/silent-cartographer/">使用说明</a></td>
     </tr>
   </tbody>
 </table>
@@ -150,7 +150,7 @@
 SlassGear 工具均**支持个人与商业免费使用**，我们对你的创作产出不主张任何权利或分成：
 
 - **MIT 开源**：`SG-00 Magi Dock` 与 `Godot Demos / Labs`（个别示例素材另有许可，详见各仓库说明）。
-- **FSL-1.1-MIT（功能源许可）**：`SG-01` 至 `SG-05` 的新版本（`SG-01` 源码可见）。个人与商业免费使用，禁止收费倒卖、套壳竞品与收费托管，每个版本发布满 2 年后自动转为 MIT。
+- **FSL-1.1-MIT（功能源许可）**：`SG-01 Rift Frame`（源码可见）与 `SG-02 Null Matte` 的新版本。个人与商业免费使用，禁止收费倒卖、套壳竞品与收费托管，每个版本发布满 2 年后自动转为 MIT。
 - **SlassGear EULA**：`SG-06 Beat Cel`，免费商用。
 
 <div align="center">

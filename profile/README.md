@@ -73,19 +73,19 @@ Draft concept art and four-view sheets, turn a character sheet into eight-direct
       <td align="center"><img src="assets/sg-03-logo.svg" width="48" height="48" alt="SG-03 Tape Deck" /></td>
       <td><b>SG-03 Tape Deck</b><br /><sub>Local Music Workshop · Desktop</sub></td>
       <td>Local 48 kHz stereo AI game BGM, Lofi &amp; SFX studio powered by ACE-Music-V1-Flash, with 16 built-in benchmark tracks across 8 genres for zero-GPU A/B auditioning.</td>
-      <td><i>Under Review</i> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/en/tools/ace-music-studio/">Guide &amp; Audition</a></td>
+      <td><i>Under Review</i><br /><a href="https://slassgear.com/en/tools/ace-music-studio/">Guide &amp; Audition</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/sg-04-logo.svg" width="48" height="48" alt="SG-04 Shot Rail" /></td>
       <td><b>SG-04 Shot Rail</b><br /><sub>Video Director's Desk · Desktop</sub></td>
       <td>Unified local AI video timeline combining reference-video re-generation, skeleton control, watermark removal, and super-resolution into chainable passes.</td>
-      <td><i>Under Review</i> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/en/tools/shot-rail/">Guide</a></td>
+      <td><i>Under Review</i><br /><a href="https://slassgear.com/en/tools/shot-rail/">Guide</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/sg-05-logo.svg" width="48" height="48" alt="SG-05 The Silent Cartographer" /></td>
       <td><b>SG-05 The Silent Cartographer</b><br /><sub>Local Image Workshop · Desktop</sub></td>
       <td>9-mode local game &amp; concept art studio (Krea 2, MOSS-Image, Z-Image): concept art, style transfer, 4-view sheets, inpaint, pixel sprites, game UI kits, and 4K/6K upscale.</td>
-      <td><i>Under Review</i> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/en/tools/silent-cartographer/">Guide</a></td>
+      <td><i>Under Review</i><br /><a href="https://slassgear.com/en/tools/silent-cartographer/">Guide</a></td>
     </tr>
   </tbody>
 </table>
@@ -150,7 +150,7 @@ Complete, runnable Godot 4 open-source projects (`MIT`) outside the SG numbering
 Every SlassGear tool is **free for personal and commercial use**—we claim zero rights or royalties over what you create:
 
 - **MIT Open Source**: `SG-00 Magi Dock` and `Godot Demos / Labs` (individual demo assets may carry separate licenses noted per repo).
-- **FSL-1.1-MIT (Fair Source)**: Current versions of `SG-01`–`SG-05` (`SG-01` source-available). Free for personal and commercial use; no paid reselling, competing commercial repackaging, or paid hosted substitutes; converts automatically to MIT 2 years after release.
+- **FSL-1.1-MIT (Fair Source)**: Current versions of `SG-01 Rift Frame` (source-available) and `SG-02 Null Matte`. Free for personal and commercial use; no paid reselling, competing commercial repackaging, or paid hosted substitutes; converts automatically to MIT 2 years after release.
 - **SlassGear EULA**: `SG-06 Beat Cel`, free for commercial use.
 
 <div align="center">
