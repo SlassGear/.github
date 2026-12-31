@@ -64,16 +64,16 @@
       <td><b>已发布</b> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/apps/matting/">在线打开</a> · <a href="https://slassgear.com/tools/matting/">使用说明</a></td>
     </tr>
     <tr>
+      <td align="center"><img src="assets/sg-03-logo.svg" width="48" height="48" alt="SG-03 Tape Deck" /></td>
+      <td><b>SG-03 Tape Deck</b><br /><sub>本地作曲工坊 · 桌面应用</sub></td>
+      <td>基于 ACE-Music-V1-Flash 的本地优先 AI 游戏音乐与影视音效工坊（48 kHz 立体声）：支持快速创作、音乐家模式与歌曲逆向，内置 81 套实测配方与 52 首在线案例、纯 CPU 真 5 通道 NES 2A03 芯片合成、三域可插拔 QA，提供格纳库一键部署与 Windows 离线包。</td>
+      <td><b>已发布</b> · <code>FSL-1.1-MIT</code><br /><a href="https://github.com/SlassGear/tape-deck">GitHub</a> · <a href="https://github.com/SlassGear/tape-deck/releases">Releases</a> · <a href="https://slassgear.com/downloads/#ace-music-studio">下载</a> · <a href="https://slassgear.com/tools/tape-deck/">说明与试听</a> · <a href="https://slassgear.com/tools/tape-deck/manual/">交互手册</a></td>
+    </tr>
+    <tr>
       <td align="center"><img src="assets/sg-06-logo.svg" width="48" height="48" alt="SG-06 Beat Cel" /></td>
       <td><b>SG-06 Beat Cel</b><br /><sub>像素动画节拍台 · 网页工具</sub></td>
       <td>在浏览器里给像素动画抽帧、停帧、修像素，对照差异分数与经典节奏让动作更有传统像素重量；只用已有帧，不上传素材。</td>
-      <td><b>已发布</b> · <code>SlassGear EULA</code><br /><a href="https://slassgear.com/apps/cadence/">在线打开</a> · <a href="https://slassgear.com/tools/beat-cel/">使用说明</a></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="assets/sg-03-logo.svg" width="48" height="48" alt="SG-03 Tape Deck" /></td>
-      <td><b>SG-03 Tape Deck</b><br /><sub>本地作曲工坊 · 桌面应用</sub></td>
-      <td>基于 ACE-Music-V1-Flash 的本地 48 kHz 立体声游戏 BGM、Lofi 与音效工坊，内置 8 大风格 16 首实测案例，免显卡即可 A/B 瞬切试听。</td>
-      <td><i>监修中...</i><br /><a href="https://slassgear.com/tools/ace-music-studio/">说明与试听</a></td>
+      <td><b>已发布</b> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/apps/cadence/">在线打开</a> · <a href="https://slassgear.com/tools/beat-cel/">使用说明</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/sg-04-logo.svg" width="48" height="48" alt="SG-04 Shot Rail" /></td>
@@ -150,8 +150,7 @@
 SlassGear 工具均**支持个人与商业免费使用**，我们对你的创作产出不主张任何权利或分成：
 
 - **MIT 开源**：`SG-00 Magi Dock` 与 `Godot Demos / Labs`（个别示例素材另有许可，详见各仓库说明）。
-- **FSL-1.1-MIT（功能源许可）**：`SG-01 Rift Frame`（源码可见）与 `SG-02 Null Matte` 的新版本。个人与商业免费使用，禁止收费倒卖、套壳竞品与收费托管，每个版本发布满 2 年后自动转为 MIT。
-- **SlassGear EULA**：`SG-06 Beat Cel`，免费商用。
+- **FSL-1.1-MIT（功能源许可）**：`SG-01 Rift Frame`（源码可见）、`SG-02 Null Matte`、`SG-03 Tape Deck`（源码可见）与 `SG-06 Beat Cel` 的新版本。个人与商业免费使用，禁止收费倒卖、套壳竞品与收费托管，每个版本发布满 2 年后自动转为 MIT。
 
 <div align="center">
   <sub>

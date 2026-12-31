@@ -64,16 +64,16 @@ Draft concept art and four-view sheets, turn a character sheet into eight-direct
       <td><b>Active</b> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/apps/matting/">Launch Online</a> · <a href="https://slassgear.com/en/tools/matting/">Guide</a></td>
     </tr>
     <tr>
+      <td align="center"><img src="assets/sg-03-logo.svg" width="48" height="48" alt="SG-03 Tape Deck" /></td>
+      <td><b>SG-03 Tape Deck</b><br /><sub>Local Music Workshop · Desktop</sub></td>
+      <td>Local-first 48 kHz stereo AI music &amp; film SFX workshop powered by ACE-Music-V1-Flash: Quick Create, Musician Mode &amp; Song Reverse, 81 verified recipes &amp; 52 online showcases, true 5-ch NES 2A03 CPU synth, 3-domain pluggable QA, kakunouko one-click setup &amp; Windows offline bundles.</td>
+      <td><b>Active</b> · <code>FSL-1.1-MIT</code><br /><a href="https://github.com/SlassGear/tape-deck">GitHub</a> · <a href="https://github.com/SlassGear/tape-deck/releases">Releases</a> · <a href="https://slassgear.com/en/downloads/#ace-music-studio">Download</a> · <a href="https://slassgear.com/en/tools/tape-deck/">Guide &amp; Audition</a> · <a href="https://slassgear.com/en/tools/tape-deck/manual/">Manual</a></td>
+    </tr>
+    <tr>
       <td align="center"><img src="assets/sg-06-logo.svg" width="48" height="48" alt="SG-06 Beat Cel" /></td>
       <td><b>SG-06 Beat Cel</b><br /><sub>Pixel Animation Beat Bench · Web App</sub></td>
       <td>Browser-local timing editor to drop frames, stretch key pose holds, inspect frame-diff scores &amp; arcade rhythms, and touch up pixels—reusing only your existing frames, zero uploads.</td>
-      <td><b>Active</b> · <code>SlassGear EULA</code><br /><a href="https://slassgear.com/apps/cadence/">Launch Online</a> · <a href="https://slassgear.com/en/tools/beat-cel/">Guide</a></td>
-    </tr>
-    <tr>
-      <td align="center"><img src="assets/sg-03-logo.svg" width="48" height="48" alt="SG-03 Tape Deck" /></td>
-      <td><b>SG-03 Tape Deck</b><br /><sub>Local Music Workshop · Desktop</sub></td>
-      <td>Local 48 kHz stereo AI game BGM, Lofi &amp; SFX studio powered by ACE-Music-V1-Flash, with 16 built-in benchmark tracks across 8 genres for zero-GPU A/B auditioning.</td>
-      <td><i>Under Review</i><br /><a href="https://slassgear.com/en/tools/ace-music-studio/">Guide &amp; Audition</a></td>
+      <td><b>Active</b> · <code>FSL-1.1-MIT</code><br /><a href="https://slassgear.com/apps/cadence/">Launch Online</a> · <a href="https://slassgear.com/en/tools/beat-cel/">Guide</a></td>
     </tr>
     <tr>
       <td align="center"><img src="assets/sg-04-logo.svg" width="48" height="48" alt="SG-04 Shot Rail" /></td>
@@ -150,8 +150,7 @@ Complete, runnable Godot 4 open-source projects (`MIT`) outside the SG numbering
 Every SlassGear tool is **free for personal and commercial use**—we claim zero rights or royalties over what you create:
 
 - **MIT Open Source**: `SG-00 Magi Dock` and `Godot Demos / Labs` (individual demo assets may carry separate licenses noted per repo).
-- **FSL-1.1-MIT (Fair Source)**: Current versions of `SG-01 Rift Frame` (source-available) and `SG-02 Null Matte`. Free for personal and commercial use; no paid reselling, competing commercial repackaging, or paid hosted substitutes; converts automatically to MIT 2 years after release.
-- **SlassGear EULA**: `SG-06 Beat Cel`, free for commercial use.
+- **FSL-1.1-MIT (Fair Source)**: Current versions of `SG-01 Rift Frame` (source-available), `SG-02 Null Matte`, `SG-03 Tape Deck` (source-available), and `SG-06 Beat Cel`. Free for personal and commercial use; no paid reselling, competing commercial repackaging, or paid hosted substitutes; converts automatically to MIT 2 years after release.
 
 <div align="center">
   <sub>
